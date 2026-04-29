@@ -1,0 +1,2 @@
+1. The bug was that num1 and num2 were strings instead of numbers. JS treated them as strings, so num1 + num2 made "23" instead of 5.
+2. I would fix it by converting the input values to numbers before adding them. This makes JS do numeric addition instead of string concatenation.
